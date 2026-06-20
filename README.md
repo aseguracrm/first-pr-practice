@@ -4,7 +4,7 @@ A tiny repository for practicing the GitHub pull request workflow.
 
 ## What is this?
 
-This repo exists soley to practice forking, branching, and opening pull requests on GitHub.
+This repo exists solely to practice forking, branching, and opening pull requests on GitHub.
 
 ## How to contribute
 
